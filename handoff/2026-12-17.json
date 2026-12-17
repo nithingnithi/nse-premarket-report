@@ -1,0 +1,663 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-17",
+  "cutoff_IST": "2026-12-17T07:45:00+05:30",
+  "collected_at_IST": "2026-12-17T13:50:51.176270+05:30",
+  "mode": "MORNING_BRIEF",
+  "source_run": "50009119675",
+  "options": {
+    "NIFTY": {
+      "status": "PROVISIONAL",
+      "expiry": "2026-12-22",
+      "strikes": 118,
+      "unit": "UNVERIFIED_RAW",
+      "pcr_previous": "0.8396111786148238153098420413",
+      "pcr_current": "0.5961323500699740522204652119",
+      "pcr_direction": "DOWN",
+      "call_walls": [
+        "27500.00"
+      ],
+      "put_walls": [
+        "25200.00"
+      ],
+      "max_pain": [
+        "25800.00"
+      ],
+      "call_oi_change": 80780635,
+      "put_oi_change": 25349350
+    },
+    "BANKNIFTY": {
+      "status": "UNAVAILABLE",
+      "reason": "Unpaired"
+    }
+  },
+  "global": [
+    {
+      "name": "HANG SENG",
+      "value": 21818.0,
+      "asof": "2026-12-17T07:44:00+05:30",
+      "status": "PROVISIONAL",
+      "reason": "Last observed quote; market-session completeness not verified",
+      "previous_close": "21956.81",
+      "change_pct": "-0.6321956604807346786714463531"
+    },
+    {
+      "name": "DOW JONES",
+      "value": 48055.28,
+      "asof": "2026-12-17T01:29:59+05:30",
+      "status": "PROVISIONAL",
+      "reason": "Last observed quote; market-session completeness not verified",
+      "previous_close": "47734.51",
+      "change_pct": "0.6719876248860625153583853694"
+    },
+    {
+      "name": "USD INR",
+      "value": 92.08,
+      "asof": "2026-12-17T03:58:00+05:30",
+      "status": "PROVISIONAL",
+      "reason": "Last observed quote; market-session completeness not verified",
+      "previous_close": "92.09",
+      "change_pct": "-0.01085894233901617982408513411"
+    },
+    {
+      "name": "Oil (Brent)",
+      "value": 87.06,
+      "asof": "2026-12-17T07:44:00+05:30",
+      "status": "PROVISIONAL",
+      "reason": "Last observed quote; market-session completeness not verified",
+      "previous_close": "86.64",
+      "change_pct": "0.4847645429362880886426592798"
+    },
+    {
+      "name": "S&P",
+      "value": 7005.44,
+      "asof": "2026-12-17T01:29:59+05:30",
+      "status": "PROVISIONAL",
+      "reason": "Last observed quote; market-session completeness not verified",
+      "previous_close": "6914.46",
+      "change_pct": "1.315793279590886345426830150"
+    },
+    {
+      "name": "GIFT NIFTY",
+      "value": 25632.5,
+      "asof": "2026-12-17T07:44:00+05:30",
+      "status": "PROVISIONAL",
+      "reason": "Last observed quote; market-session completeness not verified",
+      "previous_close": "25684.5",
+      "change_pct": "-0.2024567346064747221086647589"
+    },
+    {
+      "name": "US Tech 100",
+      "value": 23518.22,
+      "asof": "2026-12-17T01:29:59+05:30",
+      "status": "PROVISIONAL",
+      "reason": "Last observed quote; market-session completeness not verified",
+      "previous_close": "23127.43",
+      "change_pct": "1.689725144557782684889760773"
+    },
+    {
+      "name": "Oil (WTI)",
+      "value": 78.72,
+      "asof": "2026-12-17T07:44:00+05:30",
+      "status": "PROVISIONAL",
+      "reason": "Last observed quote; market-session completeness not verified",
+      "previous_close": "78.42",
+      "change_pct": "0.3825554705432287681713848508"
+    },
+    {
+      "name": "NIKKEI 225",
+      "value": 59345.16,
+      "asof": "2026-12-17T07:44:00+05:30",
+      "status": "PROVISIONAL",
+      "reason": "Last observed quote; market-session completeness not verified",
+      "previous_close": "59671.008",
+      "change_pct": "-0.5460742342411913001369107088"
+    }
+  ],
+  "calendar": [
+    {
+      "title": "Gross Domestic Product",
+      "agency": "BEA",
+      "date_IST": "2026-12-23",
+      "scheduled_IST": "2026-12-23T19:00:00+05:30",
+      "source": "https://apps.bea.gov/API/signup/release_dates.json"
+    },
+    {
+      "title": "Gross Domestic Product by State and Personal Income by State",
+      "agency": "BEA",
+      "date_IST": "2026-12-23",
+      "scheduled_IST": "2026-12-23T19:00:00+05:30",
+      "source": "https://apps.bea.gov/API/signup/release_dates.json"
+    }
+  ],
+  "news": [
+    {
+      "title": "Gift Nifty indicates a cautious beginning for Indian stocks on Thursday",
+      "url": "https://www.thehindubusinessline.com/markets/gift-nifty-indicates-a-cautious-beginning-for-indian-stocks-on-thursday/article71825440.ece",
+      "source": "www.thehindubusinessline.com",
+      "published_IST": "2026-12-17T07:39:29.000000+05:30"
+    },
+    {
+      "title": "Nifty IT falls 2.7% as HCL Tech, Infosys lead sell-off",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-it-falls-2-7-as-hcl-tech-infosys-lead-sell-off/articleshow/136805522.cms",
+      "source": "economictimes.indiatimes.com",
+      "published_IST": "2026-12-17T05:50:48.000000+05:30"
+    },
+    {
+      "title": "Nifty near key supports, breach may trigger price correction: Ajit Mishra",
+      "url": "https://www.business-standard.com/markets/news/nifty-near-key-supports-breach-may-trigger-price-correction-ajit-mishra-126121700095_1.html",
+      "source": "www.business-standard.com",
+      "published_IST": "2026-12-17T07:44:04.000000+05:30"
+    },
+    {
+      "title": "RBI swaps near-term bonds worth Rs 1.25 lakh crore",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/rbi-swaps-near-term-bonds-worth-rs-1-25-lakh-crore/articleshow/136806785.cms",
+      "source": "economictimes.indiatimes.com",
+      "published_IST": "2026-12-17T07:34:12.000000+05:30"
+    },
+    {
+      "title": "Sebi sets stricter safeguards for bullion backing ETFs, derivatives",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-sets-stricter-safeguards-for-bullion-backing-etfs-derivatives/articleshow/136806650.cms",
+      "source": "economictimes.indiatimes.com",
+      "published_IST": "2026-12-17T07:21:45.000000+05:30"
+    },
+    {
+      "title": "Stock Market Live Updates: GIFT Nifty signals a negative start; Asian shares trade higher - The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-hindalco-share-price-17-december-2026/liveblog/136806568.cms",
+      "source": "economictimes.indiatimes.com",
+      "published_IST": "2026-12-17T07:02:40.000000+05:30"
+    },
+    {
+      "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns/articleshow/136806816.cms",
+      "source": "economictimes.indiatimes.com",
+      "published_IST": "2026-12-17T07:33:15.000000+05:30"
+    },
+    {
+      "title": "ANZ Restructures Amid Global Market Shifts; Yen Steady Before BOJ Decision",
+      "url": "https://www2.stockmarketwatch.com/stock-market-news/anz-restructures-amid-global-market-shifts-yen-steady-before-boj-decision/76377/",
+      "source": "www2.stockmarketwatch.com",
+      "published_IST": "2026-12-17T06:38:14.000000+05:30"
+    }
+  ],
+  "vix_flag": "NORMAL",
+  "score": {
+    "signals": {
+      "futures_build_up": -1,
+      "pcr_direction": -1,
+      "strike_walls": 1,
+      "fii_futures": -1,
+      "fii_cash": 1,
+      "dii_cash": 1
+    },
+    "score": 0,
+    "available": 6,
+    "total": 6,
+    "missing": [],
+    "missing_count": 0,
+    "score_range": [
+      0,
+      0
+    ],
+    "possible_categories": [
+      "NEUTRAL"
+    ],
+    "bias": "NEUTRAL"
+  },
+  "limitations": [
+    "Cash: \u20b9 cr per user assumption; no rescaling. Futures and option OI use raw provider counts.",
+    "PCR and walls are correlated; no DII-offset bonus.",
+    "Provider redistribution rights remain unverified."
+  ],
+  "trading_day": "OPEN",
+  "flows": [
+    {
+      "check": "NIFTY futures",
+      "status": "PASS",
+      "instrument_key": "NSE_FO|58875",
+      "expiry": "2026-12-29",
+      "daily_observations": [
+        {
+          "date": "2026-12-16",
+          "bar_start_IST": "2026-12-16T00:00:00+05:30",
+          "close": "25733.2",
+          "volume": 2403960,
+          "oi_raw": 12130430
+        },
+        {
+          "date": "2026-12-15",
+          "bar_start_IST": "2026-12-15T00:00:00+05:30",
+          "close": "26025.6",
+          "volume": 2394665,
+          "oi_raw": 11738610
+        }
+      ],
+      "intraday_closed_session_fallback": false,
+      "units": "Price in index points; OI raw provider counts (docs say contracts); independent unit reconciliation pending."
+    },
+    {
+      "check": "BANKNIFTY futures",
+      "status": "PASS",
+      "instrument_key": "NSE_FO|58872",
+      "expiry": "2026-12-29",
+      "daily_observations": [
+        {
+          "date": "2026-12-16",
+          "bar_start_IST": "2026-12-16T00:00:00+05:30",
+          "close": "63508.8",
+          "volume": 574170,
+          "oi_raw": 1688640
+        },
+        {
+          "date": "2026-12-15",
+          "bar_start_IST": "2026-12-15T00:00:00+05:30",
+          "close": "64481.8",
+          "volume": 573990,
+          "oi_raw": 1673550
+        }
+      ],
+      "intraday_closed_session_fallback": false,
+      "units": "Price in index points; OI raw provider counts (docs say contracts); independent unit reconciliation pending."
+    },
+    {
+      "check": "FII index-futures positions",
+      "status": "PASS",
+      "scope": "Aggregate NSE index futures; not Nifty-only or Bank-Nifty-only.",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "provider_time_stamp_ms": 1797359400000,
+          "long_contracts": 44675,
+          "short_contracts": 140428,
+          "net_contracts": -95753,
+          "long_divided_by_short": "0.3181345600592474435297803857",
+          "ratio_note": "long / short"
+        },
+        {
+          "date": "2026-12-15",
+          "provider_time_stamp_ms": 1797273000000,
+          "long_contracts": 46592,
+          "short_contracts": 133473,
+          "net_contracts": -86881,
+          "long_divided_by_short": "0.3490743446240063533448712474",
+          "ratio_note": "long / short"
+        }
+      ]
+    },
+    {
+      "check": "FII cash",
+      "status": "PASS",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "provider_time_stamp_ms": 1797359400000,
+          "buy_raw": "15165.96",
+          "sell_raw": "13181.55",
+          "net_raw": "1984.41"
+        },
+        {
+          "date": "2026-12-15",
+          "provider_time_stamp_ms": 1797273000000,
+          "buy_raw": "16772.64",
+          "sell_raw": "15704.44",
+          "net_raw": "1068.20"
+        },
+        {
+          "date": "2026-12-14",
+          "provider_time_stamp_ms": 1797186600000,
+          "buy_raw": "15806.22",
+          "sell_raw": "14064.23",
+          "net_raw": "1741.99"
+        },
+        {
+          "date": "2026-12-11",
+          "provider_time_stamp_ms": 1796927400000,
+          "buy_raw": "13120.61",
+          "sell_raw": "13565.06",
+          "net_raw": "-444.45"
+        },
+        {
+          "date": "2026-12-10",
+          "provider_time_stamp_ms": 1796841000000,
+          "buy_raw": "19896.43",
+          "sell_raw": "14910.87",
+          "net_raw": "4985.56"
+        }
+      ],
+      "net_sum_last_3_raw": "4794.60",
+      "net_sum_last_5_raw": "9335.71",
+      "units": "\u20b9 cr",
+      "unit_basis": "User-specified assumption; no rescaling; independent reconciliation pending"
+    },
+    {
+      "check": "DII cash",
+      "status": "PASS",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "provider_time_stamp_ms": 1797359400000,
+          "buy_raw": "16890.94",
+          "sell_raw": "17317.3",
+          "net_raw": "-426.36"
+        },
+        {
+          "date": "2026-12-15",
+          "provider_time_stamp_ms": 1797273000000,
+          "buy_raw": "11557.6",
+          "sell_raw": "14033.55",
+          "net_raw": "-2475.95"
+        },
+        {
+          "date": "2026-12-14",
+          "provider_time_stamp_ms": 1797186600000,
+          "buy_raw": "14303.37",
+          "sell_raw": "13491.04",
+          "net_raw": "812.33"
+        },
+        {
+          "date": "2026-12-11",
+          "provider_time_stamp_ms": 1796927400000,
+          "buy_raw": "15314.1",
+          "sell_raw": "14041.78",
+          "net_raw": "1272.32"
+        },
+        {
+          "date": "2026-12-10",
+          "provider_time_stamp_ms": 1796841000000,
+          "buy_raw": "18962.28",
+          "sell_raw": "15017.89",
+          "net_raw": "3944.39"
+        }
+      ],
+      "net_sum_last_3_raw": "-2089.98",
+      "net_sum_last_5_raw": "3126.73",
+      "units": "\u20b9 cr",
+      "unit_basis": "User-specified assumption; no rescaling; independent reconciliation pending"
+    }
+  ],
+  "completed_sessions": {
+    "NSE": [
+      "2026-12-16",
+      "2026-12-15",
+      "2026-12-14",
+      "2026-12-11",
+      "2026-12-10"
+    ],
+    "NFO": [
+      "2026-12-16",
+      "2026-12-15"
+    ],
+    "BSE": [
+      "2026-12-16",
+      "2026-12-15"
+    ]
+  },
+  "latest_nse_close_IST": "2026-12-16T15:30:00+05:30",
+  "spot": {
+    "NIFTY": {
+      "status": "PASS",
+      "latest_date": "2026-12-16",
+      "previous_date": "2026-12-15",
+      "high": "25880.4",
+      "low": "25637.0",
+      "source": "Upstox daily candle",
+      "close": "25666.7",
+      "previous_close": "25900.6",
+      "change": "-233.9",
+      "change_pct": "-0.9030678825973143479301637800",
+      "unit": "index points"
+    },
+    "BANKNIFTY": {
+      "status": "PASS",
+      "latest_date": "2026-12-16",
+      "previous_date": "2026-12-15",
+      "high": "64008.95",
+      "low": "63070.8",
+      "source": "Upstox daily candle",
+      "close": "63250.95",
+      "previous_close": "64081.75",
+      "change": "-830.80",
+      "change_pct": "-1.296468963472439501106009121",
+      "unit": "index points"
+    },
+    "MIDCAP100": {
+      "status": "PASS",
+      "latest_date": "2026-12-16",
+      "previous_date": "2026-12-15",
+      "high": "62374.25",
+      "low": "61766.5",
+      "source": "Upstox daily candle",
+      "close": "61866.15",
+      "previous_close": "62353.2",
+      "change": "-487.05",
+      "change_pct": "-0.7811146821654702565385577645",
+      "unit": "index points"
+    },
+    "SMALLCAP100": {
+      "status": "PASS",
+      "latest_date": "2026-12-16",
+      "previous_date": "2026-12-15",
+      "high": "19876.2",
+      "low": "19631.4",
+      "source": "Upstox daily candle",
+      "close": "19659.15",
+      "previous_close": "19825.35",
+      "change": "-166.20",
+      "change_pct": "-0.8383206349446541927380853301",
+      "unit": "index points"
+    },
+    "SENSEX": {
+      "status": "PASS",
+      "latest_date": "2026-12-16",
+      "previous_date": "2026-12-15",
+      "high": "84334.64",
+      "low": "83449.81",
+      "source": "Upstox daily candle",
+      "close": "83537.32",
+      "previous_close": "84459.91",
+      "change": "-922.59",
+      "change_pct": "-1.092340733017593790947681569",
+      "unit": "index points"
+    }
+  },
+  "sectors": {
+    "PSU Bank": {
+      "status": "PASS",
+      "latest_date": "2026-12-16",
+      "previous_date": "2026-12-15",
+      "high": "9572.85",
+      "low": "9185.0",
+      "source": "Upstox daily candle",
+      "close": "9231.45",
+      "previous_close": "9591.45",
+      "change": "-360.00",
+      "change_pct": "-3.753342820949908512268739346",
+      "unit": "index points"
+    },
+    "Realty": {
+      "status": "PASS",
+      "latest_date": "2026-12-16",
+      "previous_date": "2026-12-15",
+      "high": "963.75",
+      "low": "944.55",
+      "source": "Upstox daily candle",
+      "close": "949.7",
+      "previous_close": "954.3",
+      "change": "-4.6",
+      "change_pct": "-0.4820287121450277690453735723",
+      "unit": "index points"
+    },
+    "Auto": {
+      "status": "PASS",
+      "latest_date": "2026-12-16",
+      "previous_date": "2026-12-15",
+      "high": "28992.55",
+      "low": "28488.35",
+      "source": "Upstox daily candle",
+      "close": "28539.8",
+      "previous_close": "28906.65",
+      "change": "-366.85",
+      "change_pct": "-1.269085141308314868723978738",
+      "unit": "index points"
+    },
+    "FMCG": {
+      "status": "PASS",
+      "latest_date": "2026-12-16",
+      "previous_date": "2026-12-15",
+      "high": "48890.8",
+      "low": "48374.45",
+      "source": "Upstox daily candle",
+      "close": "48712.3",
+      "previous_close": "48576.3",
+      "change": "136.0",
+      "change_pct": "0.2799719204632711836842246116",
+      "unit": "index points"
+    },
+    "Energy": {
+      "status": "PASS",
+      "latest_date": "2026-12-16",
+      "previous_date": "2026-12-15",
+      "high": "36547.5",
+      "low": "36144.65",
+      "source": "Upstox daily candle",
+      "close": "36170.15",
+      "previous_close": "36348.45",
+      "change": "-178.30",
+      "change_pct": "-0.4905298575317516978027948922",
+      "unit": "index points"
+    },
+    "IT": {
+      "status": "PASS",
+      "latest_date": "2026-12-16",
+      "previous_date": "2026-12-15",
+      "high": "33652.75",
+      "low": "32833.4",
+      "source": "Upstox daily candle",
+      "close": "32949.8",
+      "previous_close": "33867.05",
+      "change": "-917.25",
+      "change_pct": "-2.708384698401543683314608152",
+      "unit": "index points"
+    }
+  },
+  "cm_market_fallback": {
+    "status": "NOT_NEEDED",
+    "used": []
+  },
+  "vix_daily": {
+    "status": "PASS",
+    "latest_date": "2026-12-16",
+    "previous_date": "2026-12-15",
+    "high": "14.8",
+    "low": "13.88",
+    "source": "Upstox daily candle",
+    "close": "14.58",
+    "previous_close": "14.25",
+    "change": "0.33",
+    "change_pct": "2.315789473684210526315789474",
+    "unit": "index points"
+  },
+  "archive_sources": [
+    "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261216_F_0000.csv.zip",
+    "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261215_F_0000.csv.zip"
+  ],
+  "vix": {
+    "status": "UNAVAILABLE",
+    "reason": "Not a confirmed previous-session observation"
+  },
+  "extra_data": {
+    "us_10y": {
+      "status": "PROVISIONAL",
+      "value": "4.84",
+      "date": "2026-12-15",
+      "previous": "4.86",
+      "change_bp": "-2.00",
+      "unit": "%",
+      "source": "FRED DGS10",
+      "reason": "Observation date is known; release time is not supplied"
+    },
+    "adrs": {
+      "Infosys": {
+        "status": "PROVISIONAL",
+        "value": "11.8900",
+        "date": "2026-12-16",
+        "previous": "12.4800",
+        "change_pct": "-4.727564102564102564102564103",
+        "unit": "USD per ADR",
+        "source": "Alpha Vantage GLOBAL_QUOTE",
+        "reason": "End-of-day observation; publication time not supplied"
+      },
+      "HDFC Bank": {
+        "status": "UNAVAILABLE",
+        "reason": "Alpha Vantage rate limit reached"
+      },
+      "ICICI Bank": {
+        "status": "UNAVAILABLE",
+        "reason": "Alpha Vantage rate limit reached"
+      },
+      "Wipro": {
+        "status": "UNAVAILABLE",
+        "reason": "Alpha Vantage rate limit reached"
+      }
+    },
+    "metals": {
+      "GOLD": {
+        "status": "UNAVAILABLE",
+        "reason": "Spot fetched after 08:00 IST report window"
+      },
+      "SILVER": {
+        "status": "UNAVAILABLE",
+        "reason": "Spot fetched after 08:00 IST report window"
+      }
+    },
+    "requests": {
+      "fred": 1,
+      "alpha": 2
+    }
+  },
+  "news_status": "PARTIAL",
+  "news_requests_used": 12,
+  "news_note": "8 shown of 30 matched in the window; max 12 requests. Selected queries, not exhaustive.",
+  "today_india": [],
+  "india_corporate_events": {
+    "status": "UNAVAILABLE",
+    "reason": "No dated corporate filings reviewed for this report"
+  },
+  "sbi": {
+    "news": {
+      "status": "PASS",
+      "articles": []
+    },
+    "actions": {
+      "status": "PASS",
+      "upcoming": [],
+      "last_dividend": {
+        "title": "SBI dividend \u20b917.35 per share",
+        "date": "2026-05-15",
+        "source": "Upstox",
+        "amount": "17.35"
+      }
+    },
+    "filings": {
+      "announcements": {
+        "status": "PASS",
+        "notices": [],
+        "upcoming": []
+      },
+      "board_meetings": {
+        "status": "PASS",
+        "notices": [],
+        "upcoming": []
+      },
+      "financial_results": {
+        "status": "PASS",
+        "notices": [],
+        "upcoming": []
+      }
+    }
+  },
+  "calendar_note": "Reviewed schedule snapshot is stale, future-dated or outside its covered horizon; refresh official sources.",
+  "calendar_status": "PARTIAL",
+  "collection_status": "PARTIAL",
+  "timing": "LATE_COLLECTION"
+}
