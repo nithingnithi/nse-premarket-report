@@ -1,7 +1,7 @@
 {
-  "report_date": "2026-12-22",
-  "path": "handoff/2026-12-22.json",
-  "snapshot_sha256": "d0775e9a65ae8aa9dc31d709f2e18e09685bc58ff643dc907184a85d9764196b",
+  "report_date": "2026-12-23",
+  "path": "handoff/2026-12-23.json",
+  "snapshot_sha256": "243f95254df81d013be3a4c2451768929200d7024e0cf6dc8ced0ccccdbf5d72",
   "status": "PARTIAL",
   "trading_day": "OPEN"
 }
