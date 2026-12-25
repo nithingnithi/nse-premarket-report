@@ -1,7 +1,7 @@
 {
-  "report_date": "2026-12-24",
-  "path": "handoff/2026-12-24.json",
-  "snapshot_sha256": "bfdd5cb04fadd9cf699bf6ced0faa3c5378c0fa67e0b77868a1f07cd96f88f94",
-  "status": "PARTIAL",
-  "trading_day": "OPEN"
+  "report_date": "2026-12-25",
+  "path": "handoff/2026-12-25.json",
+  "snapshot_sha256": "580381cebad2a6dfb1a828e2bc2eba7a47277de4ed4c81943b53839fac797fb2",
+  "status": "CLOSED",
+  "trading_day": "CLOSED"
 }
